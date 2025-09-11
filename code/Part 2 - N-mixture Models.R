@@ -333,7 +333,7 @@ Wolf_models_state <- list(
 Wolf_models_state_fit <- fitList(fits = Wolf_models_state)
 
 # Model selection and export for WOLF state models
-Wolf_models_state_selection <- modSel(Wolf_models_state_fit)
+Wolf_models_state_selection <- modSel(Wolf_models_state_fit, nullmod = "Null")
 
 # View the top-ranked models
 print(Wolf_models_state_selection)
@@ -393,7 +393,7 @@ Jackal_models_state <- list(
 
 # Fit and compare models
 Jackal_models_state_fit <- fitList(fits = Jackal_models_state)
-Jackal_models_state_selection <- modSel(Jackal_models_state_fit)
+Jackal_models_state_selection <- modSel(Jackal_models_state_fit, nullmod = "jNull")
 
 # Print and export
 print(Jackal_models_state_selection)
@@ -435,7 +435,7 @@ Boar_models_state <- list(
 
 # Fit and compare models
 Boar_models_state_fit <- fitList(fits = Boar_models_state)
-Boar_models_state_selection <- modSel(Boar_models_state_fit)
+Boar_models_state_selection <- modSel(Boar_models_state_fit, nullmod = "bmNull")
 
 # Print and export
 print(Boar_models_state_selection)
