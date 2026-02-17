@@ -117,7 +117,7 @@ All scripts auto-install required packages:
 
 If you use this repository in your work, please cite the corresponding manuscript:
 
-> Preiss-Bloom et al. (in prep). **Human disturbance thresholds determine the ecological role of an apex predator**.
+> Preiss-Bloom, S., Shamon, H., Amir, Z., Ben-Ami, D., & Dayan, T. (2025). Human disturbance thresholds determine the ecological role of an apex predator. Scientific Reports, 15, Article 37604. https://doi.org/10.1038/s41598-025-21402-x 
 
 ---
 
