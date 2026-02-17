@@ -40,12 +40,6 @@ Tests direct and indirect interactions among species and the effects of human ma
    - No → See Kéry & Royle (2016), Chapter 5.
    - Yes → You're ready to proceed.
 
----
-
-## 🗂 Repository Structure
-
-TO BE COMPLETED! REVISIT WHEN CODE AND DATA ARE READY! 
-
 --
 
 ## 📦 Dependencies
